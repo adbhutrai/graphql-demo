@@ -1,0 +1,22 @@
+type Query{
+    persons: [Person]
+}
+
+type Person{
+    id: String!
+    firstName: String!
+    lastName: String
+    accounts: [Account]
+}
+type Account{
+    id: String!
+    name: String!
+    accountNumber: String
+    kycStatus: String
+    riskProfile: RiskProfile
+}
+type RiskProfile{
+    id: String!
+    name: String!
+    description: String
+}   
